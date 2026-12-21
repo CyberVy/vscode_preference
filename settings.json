@@ -150,5 +150,6 @@
     "workbench.editor.enablePreview": false,
     "editor.accessibilitySupport": "off",
     "security.promptForLocalFileProtocolHandling": false,
-    "workbench.colorTheme": "Visual Studio Dark"
+    "workbench.colorTheme": "Visual Studio Dark",
+    "editor.textMateWebAssembly": true
 }
